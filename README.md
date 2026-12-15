@@ -1,8 +1,12 @@
 # Life Insurance Pricing, Reserving Engine
 
 # 📊 ULIP Actuarial Dashboard
+<<<<<<< HEAD
 <img width="1849" height="941" alt="image" src="https://github.com/user-attachments/assets/69b42b81-f6ff-4415-9bb6-445d65801edb" />
 
+=======
+![alt text](image.png)
+>>>>>>> 966953f9 (unit_and_nav_calculation updated)
 An interactive actuarial modelling and financial analysis application for a **Unit Linked Insurance Plan (ULIP)**, developed using Python and Streamlit.
 
 The dashboard brings together key actuarial calculations from a 12-notebook educational ULIP case study into a single interactive application. It enables users to explore policy pricing assumptions, investment fund projections, mortality charges, policyholder benefits, actuarial liabilities, insurer profitability, and sensitivity analysis.
