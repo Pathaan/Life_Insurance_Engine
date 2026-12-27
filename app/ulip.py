@@ -2,6 +2,9 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
+
+
+
 st.set_page_config(
     page_title="ULIP Actuarial Projection",
     page_icon="📊",
@@ -270,9 +273,9 @@ if "unit_df" in st.session_state and "nuf_df" in st.session_state:
 
     with tab_unit:
         st.markdown("#### Unit Fund cash-flow projection")
-        m1, m2 = st.columns(2)
+        m1,  = st.columns(1)
         m1.metric("Final unit fund", f"₹{unit_df['Fund at End Year'].iloc[-1]:,.2f}")
-        m2.metric("Total management charges", f"₹{unit_df['Management Charge'].sum():,.2f}")
+       # m2.metric("Total management charges", f"₹{unit_df['Management Charge'].sum():,.2f}")
         st.dataframe(
             unit_df.style.format({
                 col: "₹{:,.2f}" for col in unit_df.columns
@@ -302,9 +305,9 @@ if "unit_df" in st.session_state and "nuf_df" in st.session_state:
                 + ". Expected death cost is blank for those years."
             )
 
-        n1, n2 = st.columns(2)
+        n1,  = st.columns(1)
         n1.metric("Total expected profit", f"₹{nuf_df['Expected Profit'].sum():,.2f}")
-        n2.metric("Year-1 expected profit", f"₹{nuf_df['Expected Profit'].iloc[0]:,.2f}")
+        
 
         nuf_format = {
             col: "₹{:,.2f}"
@@ -331,7 +334,7 @@ if "unit_df" in st.session_state and "nuf_df" in st.session_state:
             st.line_chart(unit_df.set_index("Year")[["Fund at End Year"]])
         with chart_col2:
             st.markdown("**Annual expected profit**")
-            st.bar_chart(nuf_df.set_index("Year")[["Expected Profit"]])
+            st.line_chart(nuf_df.set_index("Year")[["Expected Profit"]])
         st.markdown("**Annual charges and expenses**")
         chart_data = nuf_df.set_index("Year")[["Expenses", "Management Charge", "Expected Death Cost"]].fillna(0)
         st.line_chart(chart_data)
