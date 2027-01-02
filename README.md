@@ -1,7 +1,7 @@
 # Life Insurance Pricing, Reserving Engine
 
 # 📊 ULIP Actuarial Dashboard
-D:\Actuary\Projects Actuarial_Practice\Life_insurance_engine\reports\ulip6.jpg
+![alt text](image-1.png)
 
 # 📊 ULIP Actuarial Projection
 
